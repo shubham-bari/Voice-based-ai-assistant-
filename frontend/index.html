@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Voice Assistant - Mini Project</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Voice-Enabled Virtual Assistant</h1>
+      <p class="subtitle">Speech-to-text input + LangChain conversation + Gemini output</p>
+
+      <section id="chatBox" class="chat-box" aria-live="polite"></section>
+      <p id="speechStatus" class="speech-status">Mic idle</p>
+
+      <form id="chatForm" class="controls">
+        <input
+          id="textInput"
+          type="text"
+          placeholder="Type your message..."
+          autocomplete="off"
+          required
+        />
+        <button type="submit">Send</button>
+        <button type="button" id="micBtn">🎤 Speak</button>
+        <button type="button" id="ttsToggle">🔊 TTS: ON</button>
+      </form>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
